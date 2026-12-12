@@ -1,0 +1,21 @@
+
+Error: Error acquiring the state lock
+
+Error message: operation error DynamoDB: PutItem, https response error
+StatusCode: 400, RequestID:
+T90UHF77Q6DOH6NKBFJCDB6G3NVV4KQNSO5AEMVJF66Q9ASUAAJG,
+ConditionalCheckFailedException: The conditional request failed
+Lock Info:
+  ID:        12d0132c-57da-b311-1eb9-b76a07a4a311
+  Path:      poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate
+  Operation: OperationTypeApply
+  Who:       kaziiriad@RIAD-PC
+  Version:   1.14.5
+  Created:   2026-12-07 15:59:41.766229547 +0000 UTC
+  Info:      
+
+
+Terraform acquires a state lock to protect the state from being written
+by multiple users at the same time. Please resolve the issue above and try
+again. For most commands, you can disable locking with the "-lock=false"
+flag, but this is not recommended.

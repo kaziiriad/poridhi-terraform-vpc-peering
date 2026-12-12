@@ -1,0 +1,23 @@
+{
+    "Items": [
+        {
+            "LockID": {
+                "S": "poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate"
+            },
+            "Info": {
+                "S": "{\"ID\":\"12d0132c-57da-b311-1eb9-b76a07a4a311\",\"Operation\":\"OperationTypeApply\",\"Info\":\"\",\"Who\":\"kaziiriad@RIAD-PC\",\"Version\":\"1.14.5\",\"Created\":\"2026-12-07T15:59:41.766229547Z\",\"Path\":\"poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate\"}"
+            }
+        },
+        {
+            "LockID": {
+                "S": "poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate-md5"
+            },
+            "Digest": {
+                "S": "f12b9c1f42890a1baa816a3ede1c936b"
+            }
+        }
+    ],
+    "Count": 2,
+    "ScannedCount": 2,
+    "ConsumedCapacity": null
+}

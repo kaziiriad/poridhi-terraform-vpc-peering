@@ -1,0 +1,34 @@
+# Terraform files
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# SSH keys and secrets
+*.pem
+*.key
+*.pub
+keys/
+
+# Local tooling / browser artifacts
+.playwright-mcp/
+.DS_Store
+
+# Local teaching workspace (keep assignment submission clean)
+MISSION.md
+RESOURCES.md
+NOTES.md
+GLOSSARY.md
+lessons/
+reference/
+assets/
+learning-records/
+.agents/

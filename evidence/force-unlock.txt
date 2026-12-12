@@ -1,0 +1,47 @@
+=== 1. Stale lock remaining in DynamoDB after abrupt termination ===
+{
+    "Items": [
+        {
+            "LockID": {
+                "S": "poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate"
+            },
+            "Info": {
+                "S": "{\"ID\":\"9aebc764-8d8f-ce8f-f3c6-dfb6388c5dda\",\"Operation\":\"OperationTypeApply\",\"Info\":\"\",\"Who\":\"kaziiriad@RIAD-PC\",\"Version\":\"1.14.5\",\"Created\":\"2026-12-07T16:01:43.626069626Z\",\"Path\":\"poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate\"}"
+            }
+        },
+        {
+            "LockID": {
+                "S": "poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate-md5"
+            },
+            "Digest": {
+                "S": "f12b9c1f42890a1baa816a3ede1c936b"
+            }
+        }
+    ],
+    "Count": 2,
+    "ScannedCount": 2,
+    "ConsumedCapacity": null
+}
+
+=== 2. Running terraform force-unlock -force 9aebc764-8d8f-ce8f-f3c6-dfb6388c5dda ===
+Terraform state has been successfully unlocked!
+
+The state has been unlocked, and Terraform commands should now be able to
+obtain a new lock on the remote state.
+
+=== 3. DynamoDB scan after force-unlock (stale lock removed) ===
+{
+    "Items": [
+        {
+            "LockID": {
+                "S": "poridhi-tfstate-vpc-peering-23528baa/iac/vpc-peering/terraform.tfstate-md5"
+            },
+            "Digest": {
+                "S": "f12b9c1f42890a1baa816a3ede1c936b"
+            }
+        }
+    ],
+    "Count": 1,
+    "ScannedCount": 1,
+    "ConsumedCapacity": null
+}

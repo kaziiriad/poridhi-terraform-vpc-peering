@@ -1,0 +1,153 @@
+=== S3 State Object Versions (list-object-versions) ===
+{
+    "Versions": [
+        {
+            "ETag": "\"c6e1e9cc20672d90390efc9ab6561574\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 45806,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "gTACwz5Bd..KirxIyLCuXfMjo3Tgr2c2",
+            "IsLatest": true,
+            "LastModified": "2026-12-07T16:18:53+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        },
+        {
+            "ETag": "\"1a135453e02f8faa08bed7beefde1771\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 45205,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "ofSBFt9NZC9wf4IARF6F3cQ5di1oU8Fe",
+            "IsLatest": false,
+            "LastModified": "2026-12-07T16:17:23+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        },
+        {
+            "ETag": "\"248edba9538a029586b8bafd0a445e95\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 44209,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "b0HjnnJp70OhzHLcPdgOOk..fzuxhTFS",
+            "IsLatest": false,
+            "LastModified": "2026-12-07T16:16:13+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        },
+        {
+            "ETag": "\"c2c5cc44bd3498d928267e4d77b945cb\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 45806,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "KxxruGtXJ4GsQILhIq7HUkrVgvUQVbl5",
+            "IsLatest": false,
+            "LastModified": "2026-12-07T16:12:51+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        },
+        {
+            "ETag": "\"b1f04d054ee5ec9981e3353bf2bb7966\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 45806,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "txwMH74CzErgM8HkEY480lBXAvFMxdOQ",
+            "IsLatest": false,
+            "LastModified": "2026-12-07T16:08:35+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        },
+        {
+            "ETag": "\"f12b9c1f42890a1baa816a3ede1c936b\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 43385,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "0CEEHpZw8YLDh7cBKldS_IfIAzHgk7Sh",
+            "IsLatest": false,
+            "LastModified": "2026-12-07T15:57:56+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        },
+        {
+            "ETag": "\"34421214833cea65f2b35fae3d05ab4b\"",
+            "ChecksumAlgorithm": [
+                "SHA256"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 27576,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "9XH_S.nM35cKA1FJPtULgtdkhs96cVGA",
+            "IsLatest": false,
+            "LastModified": "2026-12-07T15:57:43+00:00",
+            "Owner": {
+                "ID": "9041b76f9ac8a5b61c1f1b4ae658512cdfd6a2851d7503ac9f791ca5c752a024"
+            }
+        }
+    ],
+    "RequestCharged": null,
+    "Prefix": "iac/vpc-peering/terraform.tfstate"
+}
+
+=== S3 Bucket Versioning ===
+{
+    "Status": "Enabled"
+}
+
+=== S3 Bucket Encryption ===
+{
+    "ServerSideEncryptionConfiguration": {
+        "Rules": [
+            {
+                "ApplyServerSideEncryptionByDefault": {
+                    "SSEAlgorithm": "AES256"
+                },
+                "BucketKeyEnabled": false,
+                "BlockedEncryptionTypes": {
+                    "EncryptionType": [
+                        "SSE-C"
+                    ]
+                }
+            }
+        ]
+    }
+}
+
+=== S3 Public Access Block ===
+{
+    "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+    }
+}

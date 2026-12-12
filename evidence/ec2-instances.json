@@ -1,0 +1,62 @@
+[
+    [
+        {
+            "Name": "EC2-B",
+            "InstanceId": "i-0398faf6137524c8b",
+            "InstanceType": "t3.micro",
+            "State": "running",
+            "PrivateIp": "10.1.1.252",
+            "PublicIp": "56.10.175.203",
+            "VpcId": "vpc-059fe8204831cca86",
+            "SubnetId": "subnet-00ac281b5a308d89e",
+            "Tags": [
+                {
+                    "Key": "Env",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "EC2-B"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "vpc-peering-challenge"
+                }
+            ]
+        }
+    ],
+    [
+        {
+            "Name": "EC2-A",
+            "InstanceId": "i-0ca50d931f6e86cce",
+            "InstanceType": "t3.micro",
+            "State": "running",
+            "PrivateIp": "10.0.1.85",
+            "PublicIp": "54.254.151.76",
+            "VpcId": "vpc-0a2fe10e4b4d4d64b",
+            "SubnetId": "subnet-0de8d0e024b5e00ec",
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "vpc-peering-challenge"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "EC2-A"
+                },
+                {
+                    "Key": "Env",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "terraform"
+                }
+            ]
+        }
+    ]
+]

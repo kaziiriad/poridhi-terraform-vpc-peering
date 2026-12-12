@@ -1,0 +1,143 @@
+Acquiring state lock. This may take a few moments...
+data.aws_availability_zones.available: Reading...
+data.aws_ssm_parameter.al2023_ami: Reading...
+module.vpc_a.aws_vpc.this: Refreshing state... [id=vpc-0a2fe10e4b4d4d64b]
+aws_key_pair.ssh: Refreshing state... [id=vpc-peering-challenge-dev-key]
+module.vpc_b.aws_vpc.this: Refreshing state... [id=vpc-059fe8204831cca86]
+data.aws_ssm_parameter.al2023_ami: Read complete after 1s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]
+data.aws_availability_zones.available: Read complete after 1s [id=ap-southeast-1]
+module.vpc_a.aws_internet_gateway.this: Refreshing state... [id=igw-00d1cbca431caeadb]
+module.vpc_a.aws_subnet.public: Refreshing state... [id=subnet-0de8d0e024b5e00ec]
+module.vpc_a.aws_route_table.public: Refreshing state... [id=rtb-00bd160988fd58f21]
+aws_security_group.sg_a: Refreshing state... [id=sg-00f54d81ac5b2d58b]
+module.vpc_b.aws_internet_gateway.this: Refreshing state... [id=igw-0af35462a1f6e0cff]
+module.vpc_b.aws_subnet.public: Refreshing state... [id=subnet-00ac281b5a308d89e]
+aws_vpc_peering_connection.a_to_b: Refreshing state... [id=pcx-002c79dab4228ad94]
+module.vpc_b.aws_route_table.public: Refreshing state... [id=rtb-0ee9d1e462446d311]
+aws_security_group.sg_b: Refreshing state... [id=sg-09c7ab25ead931ef2]
+aws_instance.ec2_a: Refreshing state... [id=i-0ca50d931f6e86cce]
+module.vpc_b.aws_route_table_association.public: Refreshing state... [id=rtbassoc-0de651ad34d12f048]
+module.vpc_b.aws_route.internet_access: Refreshing state... [id=r-rtb-0ee9d1e462446d3111080289494]
+module.vpc_a.aws_route_table_association.public: Refreshing state... [id=rtbassoc-049b56260f67d0c12]
+module.vpc_a.aws_route.internet_access: Refreshing state... [id=r-rtb-00bd160988fd58f211080289494]
+aws_instance.ec2_b: Refreshing state... [id=i-0398faf6137524c8b]
+aws_route.vpc_a_to_vpc_b[0]: Refreshing state... [id=r-rtb-00bd160988fd58f213322942084]
+aws_route.vpc_b_to_vpc_a: Refreshing state... [id=r-rtb-0ee9d1e462446d311179966490]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # aws_route.vpc_a_to_vpc_b[0] will be destroyed
+  # (because index [0] is out of range for count)
+  - resource "aws_route" "vpc_a_to_vpc_b" {
+      - destination_cidr_block      = "10.1.0.0/16" -> null
+      - id                          = "r-rtb-00bd160988fd58f213322942084" -> null
+      - origin                      = "CreateRoute" -> null
+      - route_table_id              = "rtb-00bd160988fd58f21" -> null
+      - state                       = "active" -> null
+      - vpc_peering_connection_id   = "pcx-002c79dab4228ad94" -> null
+        # (13 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 1 to destroy.
+aws_route.vpc_a_to_vpc_b[0]: Destroying... [id=r-rtb-00bd160988fd58f213322942084]
+aws_route.vpc_a_to_vpc_b[0]: Destruction complete after 1s
+
+Apply complete! Resources: 0 added, 0 changed, 1 destroyed.
+
+Outputs:
+
+ec2_a_private_ip = "10.0.1.85"
+ec2_a_public_ip = "54.254.151.76"
+ec2_b_private_ip = "10.1.1.252"
+ec2_b_public_ip = "56.10.175.203"
+vpc_a_id = "vpc-0a2fe10e4b4d4d64b"
+vpc_a_route_table_id = "rtb-00bd160988fd58f21"
+vpc_b_id = "vpc-059fe8204831cca86"
+vpc_b_route_table_id = "rtb-0ee9d1e462446d311"
+vpc_peering_connection_id = "pcx-002c79dab4228ad94"
+vpc_peering_status = "active"
+
+=== Ping from EC2-A (10.0.1.85) to EC2-B (10.1.1.252) AFTER removing VPC-A peering route ===
+PING 10.1.1.252 (10.1.1.252) 56(84) bytes of data.
+
+--- 10.1.1.252 ping statistics ---
+4 packets transmitted, 0 received, 100% packet loss, time 3135ms
+
+
+=== Restoring VPC-A peering route (enable_peering_route_a_to_b=true) ===
+data.aws_ssm_parameter.al2023_ami: Reading...
+data.aws_availability_zones.available: Reading...
+module.vpc_a.aws_vpc.this: Refreshing state... [id=vpc-0a2fe10e4b4d4d64b]
+module.vpc_b.aws_vpc.this: Refreshing state... [id=vpc-059fe8204831cca86]
+aws_key_pair.ssh: Refreshing state... [id=vpc-peering-challenge-dev-key]
+data.aws_ssm_parameter.al2023_ami: Read complete after 0s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]
+data.aws_availability_zones.available: Read complete after 0s [id=ap-southeast-1]
+module.vpc_a.aws_route_table.public: Refreshing state... [id=rtb-00bd160988fd58f21]
+module.vpc_b.aws_route_table.public: Refreshing state... [id=rtb-0ee9d1e462446d311]
+aws_security_group.sg_a: Refreshing state... [id=sg-00f54d81ac5b2d58b]
+module.vpc_a.aws_internet_gateway.this: Refreshing state... [id=igw-00d1cbca431caeadb]
+module.vpc_a.aws_subnet.public: Refreshing state... [id=subnet-0de8d0e024b5e00ec]
+aws_security_group.sg_b: Refreshing state... [id=sg-09c7ab25ead931ef2]
+module.vpc_b.aws_subnet.public: Refreshing state... [id=subnet-00ac281b5a308d89e]
+module.vpc_b.aws_internet_gateway.this: Refreshing state... [id=igw-0af35462a1f6e0cff]
+aws_vpc_peering_connection.a_to_b: Refreshing state... [id=pcx-002c79dab4228ad94]
+aws_route.vpc_b_to_vpc_a: Refreshing state... [id=r-rtb-0ee9d1e462446d311179966490]
+module.vpc_b.aws_route.internet_access: Refreshing state... [id=r-rtb-0ee9d1e462446d3111080289494]
+module.vpc_a.aws_route.internet_access: Refreshing state... [id=r-rtb-00bd160988fd58f211080289494]
+module.vpc_a.aws_route_table_association.public: Refreshing state... [id=rtbassoc-049b56260f67d0c12]
+aws_instance.ec2_a: Refreshing state... [id=i-0ca50d931f6e86cce]
+module.vpc_b.aws_route_table_association.public: Refreshing state... [id=rtbassoc-0de651ad34d12f048]
+aws_instance.ec2_b: Refreshing state... [id=i-0398faf6137524c8b]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # aws_route.vpc_a_to_vpc_b[0] will be created
+  + resource "aws_route" "vpc_a_to_vpc_b" {
+      + destination_cidr_block    = "10.1.0.0/16"
+      + id                        = (known after apply)
+      + instance_id               = (known after apply)
+      + instance_owner_id         = (known after apply)
+      + network_interface_id      = (known after apply)
+      + origin                    = (known after apply)
+      + route_table_id            = "rtb-00bd160988fd58f21"
+      + state                     = (known after apply)
+      + vpc_peering_connection_id = "pcx-002c79dab4228ad94"
+    }
+
+Plan: 1 to add, 0 to change, 0 to destroy.
+aws_route.vpc_a_to_vpc_b[0]: Creating...
+aws_route.vpc_a_to_vpc_b[0]: Creation complete after 1s [id=r-rtb-00bd160988fd58f213322942084]
+
+Apply complete! Resources: 1 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+ec2_a_private_ip = "10.0.1.85"
+ec2_a_public_ip = "54.254.151.76"
+ec2_b_private_ip = "10.1.1.252"
+ec2_b_public_ip = "56.10.175.203"
+vpc_a_id = "vpc-0a2fe10e4b4d4d64b"
+vpc_a_route_table_id = "rtb-00bd160988fd58f21"
+vpc_b_id = "vpc-059fe8204831cca86"
+vpc_b_route_table_id = "rtb-0ee9d1e462446d311"
+vpc_peering_connection_id = "pcx-002c79dab4228ad94"
+vpc_peering_status = "active"
+
+=== Ping from EC2-A (10.0.1.85) to EC2-B (10.1.1.252) AFTER restoring VPC-A peering route ===
+PING 10.1.1.252 (10.1.1.252) 56(84) bytes of data.
+64 bytes from 10.1.1.252: icmp_seq=1 ttl=127 time=0.287 ms
+64 bytes from 10.1.1.252: icmp_seq=2 ttl=127 time=0.305 ms
+64 bytes from 10.1.1.252: icmp_seq=3 ttl=127 time=0.309 ms
+64 bytes from 10.1.1.252: icmp_seq=4 ttl=127 time=0.297 ms
+
+--- 10.1.1.252 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3095ms
+rtt min/avg/max/mdev = 0.287/0.299/0.309/0.008 ms

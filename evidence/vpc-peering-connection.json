@@ -1,0 +1,61 @@
+{
+    "VpcPeeringConnections": [
+        {
+            "AccepterVpcInfo": {
+                "CidrBlock": "10.1.0.0/16",
+                "CidrBlockSet": [
+                    {
+                        "CidrBlock": "10.1.0.0/16"
+                    }
+                ],
+                "OwnerId": "248289369590",
+                "PeeringOptions": {
+                    "AllowDnsResolutionFromRemoteVpc": false,
+                    "AllowEgressFromLocalClassicLinkToRemoteVpc": false,
+                    "AllowEgressFromLocalVpcToRemoteClassicLink": false
+                },
+                "VpcId": "vpc-059fe8204831cca86",
+                "Region": "ap-southeast-1"
+            },
+            "RequesterVpcInfo": {
+                "CidrBlock": "10.0.0.0/16",
+                "CidrBlockSet": [
+                    {
+                        "CidrBlock": "10.0.0.0/16"
+                    }
+                ],
+                "OwnerId": "248289369590",
+                "PeeringOptions": {
+                    "AllowDnsResolutionFromRemoteVpc": false,
+                    "AllowEgressFromLocalClassicLinkToRemoteVpc": false,
+                    "AllowEgressFromLocalVpcToRemoteClassicLink": false
+                },
+                "VpcId": "vpc-0a2fe10e4b4d4d64b",
+                "Region": "ap-southeast-1"
+            },
+            "Status": {
+                "Code": "active",
+                "Message": "Active"
+            },
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "vpc-a-to-vpc-b-peering"
+                },
+                {
+                    "Key": "Env",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "terraform"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "vpc-peering-challenge"
+                }
+            ],
+            "VpcPeeringConnectionId": "pcx-002c79dab4228ad94"
+        }
+    ]
+}

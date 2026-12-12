@@ -1,0 +1,25 @@
+=== From EC2-A (54.254.151.76 / 10.0.1.85) -> ping EC2-B (10.1.1.252) ===
+ip-10-0-1-85.ap-southeast-1.compute.internal
+    inet 10.0.1.85/24 metric 512 brd 10.0.1.255 scope global dynamic ens5
+PING 10.1.1.252 (10.1.1.252) 56(84) bytes of data.
+64 bytes from 10.1.1.252: icmp_seq=1 ttl=127 time=0.297 ms
+64 bytes from 10.1.1.252: icmp_seq=2 ttl=127 time=0.311 ms
+64 bytes from 10.1.1.252: icmp_seq=3 ttl=127 time=0.290 ms
+64 bytes from 10.1.1.252: icmp_seq=4 ttl=127 time=0.375 ms
+
+--- 10.1.1.252 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3151ms
+rtt min/avg/max/mdev = 0.290/0.318/0.375/0.033 ms
+
+=== From EC2-B (56.10.175.203 / 10.1.1.252) -> ping EC2-A (10.0.1.85) ===
+ip-10-1-1-252.ap-southeast-1.compute.internal
+    inet 10.1.1.252/24 metric 512 brd 10.1.1.255 scope global dynamic ens5
+PING 10.0.1.85 (10.0.1.85) 56(84) bytes of data.
+64 bytes from 10.0.1.85: icmp_seq=1 ttl=127 time=0.298 ms
+64 bytes from 10.0.1.85: icmp_seq=2 ttl=127 time=0.294 ms
+64 bytes from 10.0.1.85: icmp_seq=3 ttl=127 time=0.287 ms
+64 bytes from 10.0.1.85: icmp_seq=4 ttl=127 time=0.285 ms
+
+--- 10.0.1.85 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3101ms
+rtt min/avg/max/mdev = 0.285/0.291/0.298/0.005 ms
